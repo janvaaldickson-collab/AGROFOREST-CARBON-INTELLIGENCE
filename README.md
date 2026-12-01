@@ -1,2 +1,2 @@
-# AGROFOREST-CARBON-INTELLIGENCE
-An AI-powered platform for agroforestry management, tree geolocation, agricultural production monitoring, and carbon asset management.
+
+[Plano de Negócios Agroflorestal – DIMARJAN Onzo](docs/plano-negocios-agroflorestal-dimarjan-onzo.md)
